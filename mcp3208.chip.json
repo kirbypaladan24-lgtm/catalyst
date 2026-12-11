@@ -1,0 +1,18 @@
+{
+  "name": "mcp3208",
+  "author": "Kirby Paladan",
+  "pins": [
+    "CH0", "CH1", "CH2", "CH3", "CH4", "CH5", "CH6", "CH7",
+    "DGND", "CS", "DIN", "DOUT", "CLK", "AGND", "VREF", "VDD"
+  ],
+  "controls": [
+    {
+      "id": "loadMode",
+      "label": "Appliance Load (0=Standby, 1=Kettle, 2=Fan, 3=Laptop, 4=Kettle+Fan)",
+      "type": "range",
+      "min": 0,
+      "max": 4,
+      "step": 1
+    }
+  ]
+}

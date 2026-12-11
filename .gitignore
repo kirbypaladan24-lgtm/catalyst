@@ -1,0 +1,10 @@
+# Arduino / PlatformIO build artifacts
+build/
+*.bin
+*.elf
+*.hex
+.ftb/
+.pio/
+.vscode/
+.idea/
+.DS_Store
